@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
 )
 
 // ExportEntry GAIA 导出条目（官方提交格式）

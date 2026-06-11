@@ -8,10 +8,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ahhsitt/helloagents-go/pkg/agents"
-	"github.com/ahhsitt/helloagents-go/pkg/core/llm"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
-	"github.com/ahhsitt/helloagents-go/pkg/tools/builtin"
+	"github.com/howerguss/helloagents-go/pkg/agents"
+	"github.com/howerguss/helloagents-go/pkg/core/llm"
+	"github.com/howerguss/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/tools/builtin"
 )
 
 func main() {

@@ -8,9 +8,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/llm"
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/core/llm"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/rag"
 )
 
 func main() {

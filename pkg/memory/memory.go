@@ -4,7 +4,7 @@ package memory
 import (
 	"context"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
 )
 
 // ConversationMemory 对话记忆接口

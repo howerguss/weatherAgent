@@ -3,7 +3,7 @@ package mcp_test
 import (
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/protocols/mcp"
+	"github.com/howerguss/helloagents-go/pkg/protocols/mcp"
 )
 
 func TestCreateContext(t *testing.T) {

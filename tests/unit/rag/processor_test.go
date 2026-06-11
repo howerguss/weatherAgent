@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/rag"
 )
 
 // mockReranker implements rag.Reranker for testing

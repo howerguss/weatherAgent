@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 func TestNewFuncTool(t *testing.T) {

@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/agents"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/agents"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
 )
 
 // EvaluationMode 评估模式

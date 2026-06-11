@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
 )
 
 // workingMessage 带有重要性和向量的消息

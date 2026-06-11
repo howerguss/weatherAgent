@@ -1,7 +1,7 @@
 package gaia
 
 import (
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
 )
 
 // Metrics GAIA 指标计算器

@@ -13,8 +13,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation/benchmarks/gaia"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/evaluation/benchmarks/gaia"
 )
 
 func main() {

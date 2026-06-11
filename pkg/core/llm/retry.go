@@ -5,7 +5,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/errors"
+	"github.com/howerguss/helloagents-go/pkg/core/errors"
 )
 
 // RetryFunc 可重试的函数类型

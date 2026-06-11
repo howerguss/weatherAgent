@@ -9,7 +9,7 @@ import (
 	"go/token"
 	"strconv"
 
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // Calculator 计算器工具

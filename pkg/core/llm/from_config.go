@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/config"
+	"github.com/howerguss/helloagents-go/pkg/core/config"
 )
 
 // FromConfig 从配置创建 LLM Provider

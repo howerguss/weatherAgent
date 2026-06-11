@@ -3,9 +3,9 @@ package llm_test
 import (
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/errors"
-	"github.com/ahhsitt/helloagents-go/pkg/core/llm"
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/core/errors"
+	"github.com/howerguss/helloagents-go/pkg/core/llm"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
 )
 
 func TestNewOpenAI_ValidAPIKey(t *testing.T) {

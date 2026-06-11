@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/ahhsitt/helloagents-go/pkg/image"
+	"github.com/howerguss/helloagents-go/pkg/image"
 )
 
 func main() {

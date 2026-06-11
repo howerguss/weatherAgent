@@ -51,3 +51,10 @@ tmp/
 
 # Debug
 __debug_bin*
+
+# 启动脚本（含 API Key，不提交）
+run-weather.sh
+
+# 环境变量文件
+*.env
+.env

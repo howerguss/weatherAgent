@@ -5,8 +5,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/errors"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/core/errors"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // mockTool implements tools.Tool for testing

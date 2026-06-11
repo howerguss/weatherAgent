@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // RAGTool RAG 检索工具

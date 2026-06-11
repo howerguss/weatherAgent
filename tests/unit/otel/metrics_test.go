@@ -5,7 +5,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/otel"
+	"github.com/howerguss/helloagents-go/pkg/otel"
 )
 
 func TestNewInMemoryMetrics(t *testing.T) {

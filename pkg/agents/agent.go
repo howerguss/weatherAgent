@@ -4,8 +4,8 @@ package agents
 import (
 	"context"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/config"
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/core/config"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
 )
 
 // Agent 定义智能代理的核心接口

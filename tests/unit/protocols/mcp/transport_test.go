@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/protocols/mcp"
+	"github.com/howerguss/helloagents-go/pkg/protocols/mcp"
 )
 
 func TestNewRequest(t *testing.T) {

@@ -6,12 +6,12 @@ import (
 	"sync"
 	"time"
 
-	agentctx "github.com/ahhsitt/helloagents-go/pkg/context"
-	"github.com/ahhsitt/helloagents-go/pkg/core/config"
-	"github.com/ahhsitt/helloagents-go/pkg/core/errors"
-	"github.com/ahhsitt/helloagents-go/pkg/core/llm"
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	agentctx "github.com/howerguss/helloagents-go/pkg/context"
+	"github.com/howerguss/helloagents-go/pkg/core/config"
+	"github.com/howerguss/helloagents-go/pkg/core/errors"
+	"github.com/howerguss/helloagents-go/pkg/core/llm"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // ReActAgent 实现 ReAct (Reasoning + Acting) 推理模式的 Agent

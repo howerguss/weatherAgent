@@ -3,7 +3,7 @@ package gaia
 import (
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
 )
 
 func TestNormalizeAnswer(t *testing.T) {

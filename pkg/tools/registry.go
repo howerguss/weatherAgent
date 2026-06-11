@@ -3,7 +3,7 @@ package tools
 import (
 	"sync"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/errors"
+	"github.com/howerguss/helloagents-go/pkg/core/errors"
 )
 
 // Registry 工具注册表

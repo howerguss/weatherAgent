@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/message"
+	"github.com/howerguss/helloagents-go/pkg/core/message"
 )
 
 // VLLMClient vLLM 客户端

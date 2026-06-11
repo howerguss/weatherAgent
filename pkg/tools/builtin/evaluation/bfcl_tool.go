@@ -8,10 +8,10 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/agents"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation/benchmarks/bfcl"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/agents"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/evaluation/benchmarks/bfcl"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // BFCLEvaluationTool BFCL 一键评估工具

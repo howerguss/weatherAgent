@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/rag"
 )
 
 func TestVectorRetriever_RetrieveWithOptions(t *testing.T) {

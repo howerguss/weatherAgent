@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/tools/builtin"
+	"github.com/howerguss/helloagents-go/pkg/tools/builtin"
 )
 
 func TestTerminal_WhitelistEnforcement(t *testing.T) {

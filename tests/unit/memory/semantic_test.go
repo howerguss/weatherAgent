@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/memory"
+	"github.com/howerguss/helloagents-go/pkg/memory"
 )
 
 // mockEmbedder implements memory.Embedder for testing

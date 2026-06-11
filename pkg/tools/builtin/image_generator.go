@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/ahhsitt/helloagents-go/pkg/image"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/image"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // ImageGenerator 图像生成工具

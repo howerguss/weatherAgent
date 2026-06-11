@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/agents"
-	"github.com/ahhsitt/helloagents-go/pkg/core/config"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/agents"
+	"github.com/howerguss/helloagents-go/pkg/core/config"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
 )
 
 // MockAgent 用于测试的 Mock Agent

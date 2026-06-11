@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/rag"
 )
 
 // MockLLMProvider 模拟 LLM 提供者（用于演示）

@@ -3,7 +3,7 @@ package agents
 import (
 	"time"
 
-	agentctx "github.com/ahhsitt/helloagents-go/pkg/context"
+	agentctx "github.com/howerguss/helloagents-go/pkg/context"
 )
 
 // Option Agent 配置选项函数

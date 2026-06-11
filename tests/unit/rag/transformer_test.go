@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/rag"
 )
 
 // mockLLMProvider implements rag.LLMProvider for testing

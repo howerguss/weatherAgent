@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/llm"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation"
-	"github.com/ahhsitt/helloagents-go/pkg/evaluation/benchmarks/datagen"
-	"github.com/ahhsitt/helloagents-go/pkg/tools"
+	"github.com/howerguss/helloagents-go/pkg/core/llm"
+	"github.com/howerguss/helloagents-go/pkg/evaluation"
+	"github.com/howerguss/helloagents-go/pkg/evaluation/benchmarks/datagen"
+	"github.com/howerguss/helloagents-go/pkg/tools"
 )
 
 // WinRateTool Win Rate 评估工具

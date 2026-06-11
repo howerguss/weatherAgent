@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ahhsitt/helloagents-go/pkg/rag"
+	"github.com/howerguss/helloagents-go/pkg/rag"
 )
 
 func TestNewInMemoryVectorStore(t *testing.T) {

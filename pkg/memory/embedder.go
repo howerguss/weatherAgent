@@ -3,7 +3,7 @@ package memory
 import (
 	"context"
 
-	"github.com/ahhsitt/helloagents-go/pkg/core/llm"
+	"github.com/howerguss/helloagents-go/pkg/core/llm"
 )
 
 // OpenAIEmbedder OpenAI 嵌入实现

@@ -9,7 +9,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/ahhsitt/helloagents-go/pkg/tools/builtin"
+	"github.com/howerguss/helloagents-go/pkg/tools/builtin"
 )
 
 func main() {
